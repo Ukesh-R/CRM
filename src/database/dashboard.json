@@ -1,0 +1,92 @@
+{
+  "revenueTrend": [
+    {
+      "month": "Aug",
+      "revenue": 199382,
+      "target": 195000
+    },
+    {
+      "month": "Sep",
+      "revenue": 204007,
+      "target": 204000
+    },
+    {
+      "month": "Oct",
+      "revenue": 186721,
+      "target": 213000
+    },
+    {
+      "month": "Nov",
+      "revenue": 208479,
+      "target": 222000
+    },
+    {
+      "month": "Dec",
+      "revenue": 231233,
+      "target": 231000
+    },
+    {
+      "month": "Jan",
+      "revenue": 235566,
+      "target": 240000
+    },
+    {
+      "month": "Feb",
+      "revenue": 228958,
+      "target": 249000
+    },
+    {
+      "month": "Mar",
+      "revenue": 261233,
+      "target": 258000
+    },
+    {
+      "month": "Apr",
+      "revenue": 259359,
+      "target": 267000
+    },
+    {
+      "month": "May",
+      "revenue": 286942,
+      "target": 276000
+    },
+    {
+      "month": "Jun",
+      "revenue": 266907,
+      "target": 285000
+    },
+    {
+      "month": "Jul",
+      "revenue": 291195,
+      "target": 294000
+    }
+  ],
+  "salesFunnel": [
+    {
+      "stage": "Leads",
+      "count": 320,
+      "value": 3100000
+    },
+    {
+      "stage": "Qualified",
+      "count": 210,
+      "value": 2400000
+    },
+    {
+      "stage": "Proposal",
+      "count": 96,
+      "value": 1450000
+    },
+    {
+      "stage": "Negotiation",
+      "count": 48,
+      "value": 980000
+    },
+    {
+      "stage": "Won",
+      "count": 27,
+      "value": 640000
+    }
+  ],
+  "monthlyTarget": 260000
+}

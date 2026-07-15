@@ -1,0 +1,274 @@
+[
+  {
+    "id": "note-1",
+    "customerId": "customer-41",
+    "authorId": "user-5",
+    "content": "Escalated a support issue — engineering is investigating.",
+    "pinned": false,
+    "createdAt": "2026-06-05T09:30:00.000Z"
+  },
+  {
+    "id": "note-2",
+    "customerId": "customer-25",
+    "authorId": "user-2",
+    "content": "Champion is leaving the company, risk of stalled deal.",
+    "pinned": false,
+    "createdAt": "2026-07-13T15:00:00.000Z"
+  },
+  {
+    "id": "note-3",
+    "customerId": "customer-42",
+    "authorId": "user-2",
+    "content": "Escalated a support issue — engineering is investigating.",
+    "pinned": false,
+    "createdAt": "2026-07-08T16:15:00.000Z"
+  },
+  {
+    "id": "note-4",
+    "customerId": "customer-20",
+    "authorId": "user-5",
+    "content": "New stakeholder joined the deal, need to re-pitch value prop.",
+    "pinned": false,
+    "createdAt": "2026-07-04T11:15:00.000Z"
+  },
+  {
+    "id": "note-5",
+    "customerId": "customer-24",
+    "authorId": "user-2",
+    "content": "New stakeholder joined the deal, need to re-pitch value prop.",
+    "pinned": true,
+    "createdAt": "2026-06-10T13:45:00.000Z"
+  },
+  {
+    "id": "note-6",
+    "customerId": "customer-42",
+    "authorId": "user-5",
+    "content": "Had a great call — they are ready to move forward with procurement.",
+    "pinned": false,
+    "createdAt": "2026-06-24T09:00:00.000Z"
+  },
+  {
+    "id": "note-7",
+    "customerId": "customer-14",
+    "authorId": "user-3",
+    "content": "Positive feedback from the pilot team.",
+    "pinned": false,
+    "createdAt": "2026-06-20T17:15:00.000Z"
+  },
+  {
+    "id": "note-8",
+    "customerId": "customer-3",
+    "authorId": "user-3",
+    "content": "Budget was cut for this quarter, revisit in Q3.",
+    "pinned": false,
+    "createdAt": "2026-06-23T11:30:00.000Z"
+  },
+  {
+    "id": "note-9",
+    "customerId": "customer-24",
+    "authorId": "user-1",
+    "content": "Champion is leaving the company, risk of stalled deal.",
+    "pinned": false,
+    "createdAt": "2026-05-31T11:15:00.000Z"
+  },
+  {
+    "id": "note-10",
+    "customerId": "customer-3",
+    "authorId": "user-5",
+    "content": "Positive feedback from the pilot team.",
+    "pinned": false,
+    "createdAt": "2026-04-25T11:15:00.000Z"
+  },
+  {
+    "id": "note-11",
+    "customerId": "customer-29",
+    "authorId": "user-4",
+    "content": "Escalated a support issue — engineering is investigating.",
+    "pinned": false,
+    "createdAt": "2026-05-21T09:15:00.000Z"
+  },
+  {
+    "id": "note-12",
+    "customerId": "customer-46",
+    "authorId": "user-3",
+    "content": "Positive feedback from the pilot team.",
+    "pinned": false,
+    "createdAt": "2026-07-11T13:30:00.000Z"
+  },
+  {
+    "id": "note-13",
+    "customerId": "customer-43",
+    "authorId": "user-5",
+    "content": "Positive feedback from the pilot team.",
+    "pinned": false,
+    "createdAt": "2026-06-25T09:00:00.000Z"
+  },
+  {
+    "id": "note-14",
+    "customerId": "customer-45",
+    "authorId": "user-2",
+    "content": "Champion is leaving the company, risk of stalled deal.",
+    "pinned": false,
+    "createdAt": "2026-06-19T09:45:00.000Z"
+  },
+  {
+    "id": "note-15",
+    "customerId": "customer-35",
+    "authorId": "user-5",
+    "content": "Champion is leaving the company, risk of stalled deal.",
+    "pinned": true,
+    "createdAt": "2026-04-23T09:30:00.000Z"
+  },
+  {
+    "id": "note-16",
+    "customerId": "customer-39",
+    "authorId": "user-2",
+    "content": "Sent over the security questionnaire responses.",
+    "pinned": false,
+    "createdAt": "2026-06-05T14:30:00.000Z"
+  },
+  {
+    "id": "note-17",
+    "customerId": "customer-23",
+    "authorId": "user-3",
+    "content": "Champion is leaving the company, risk of stalled deal.",
+    "pinned": true,
+    "createdAt": "2026-05-16T15:00:00.000Z"
+  },
+  {
+    "id": "note-18",
+    "customerId": "customer-11",
+    "authorId": "user-4",
+    "content": "Champion is leaving the company, risk of stalled deal.",
+    "pinned": false,
+    "createdAt": "2026-05-10T14:00:00.000Z"
+  },
+  {
+    "id": "note-19",
+    "customerId": "customer-30",
+    "authorId": "user-4",
+    "content": "Champion is leaving the company, risk of stalled deal.",
+    "pinned": true,
+    "createdAt": "2026-05-24T08:45:00.000Z"
+  },
+  {
+    "id": "note-20",
+    "customerId": "customer-47",
+    "authorId": "user-5",
+    "content": "Escalated a support issue — engineering is investigating.",
+    "pinned": false,
+    "createdAt": "2026-05-26T11:00:00.000Z"
+  },
+  {
+    "id": "note-21",
+    "customerId": "customer-13",
+    "authorId": "user-4",
+    "content": "Sent over the security questionnaire responses.",
+    "pinned": false,
+    "createdAt": "2026-04-20T10:45:00.000Z"
+  },
+  {
+    "id": "note-22",
+    "customerId": "customer-32",
+    "authorId": "user-1",
+    "content": "Customer asked for a discount on multi-year commitment.",
+    "pinned": false,
+    "createdAt": "2026-07-13T16:00:00.000Z"
+  },
+  {
+    "id": "note-23",
+    "customerId": "customer-16",
+    "authorId": "user-1",
+    "content": "Champion is leaving the company, risk of stalled deal.",
+    "pinned": true,
+    "createdAt": "2026-05-29T08:00:00.000Z"
+  },
+  {
+    "id": "note-24",
+    "customerId": "customer-17",
+    "authorId": "user-5",
+    "content": "Had a great call — they are ready to move forward with procurement.",
+    "pinned": false,
+    "createdAt": "2026-06-07T14:15:00.000Z"
+  },
+  {
+    "id": "note-25",
+    "customerId": "customer-21",
+    "authorId": "user-1",
+    "content": "Escalated a support issue — engineering is investigating.",
+    "pinned": false,
+    "createdAt": "2026-05-25T12:45:00.000Z"
+  },
+  {
+    "id": "note-26",
+    "customerId": "customer-19",
+    "authorId": "user-1",
+    "content": "Customer asked for a discount on multi-year commitment.",
+    "pinned": false,
+    "createdAt": "2026-05-19T09:30:00.000Z"
+  },
+  {
+    "id": "note-27",
+    "customerId": "customer-8",
+    "authorId": "user-2",
+    "content": "Sent over the security questionnaire responses.",
+    "pinned": false,
+    "createdAt": "2026-06-26T08:00:00.000Z"
+  },
+  {
+    "id": "note-28",
+    "customerId": "customer-34",
+    "authorId": "user-4",
+    "content": "Positive feedback from the pilot team.",
+    "pinned": false,
+    "createdAt": "2026-07-03T13:00:00.000Z"
+  },
+  {
+    "id": "note-29",
+    "customerId": "customer-13",
+    "authorId": "user-3",
+    "content": "Escalated a support issue — engineering is investigating.",
+    "pinned": false,
+    "createdAt": "2026-07-03T17:00:00.000Z"
+  },
+  {
+    "id": "note-30",
+    "customerId": "customer-19",
+    "authorId": "user-5",
+    "content": "Had a great call — they are ready to move forward with procurement.",
+    "pinned": false,
+    "createdAt": "2026-07-04T16:30:00.000Z"
+  },
+  {
+    "id": "note-31",
+    "customerId": "customer-27",
+    "authorId": "user-5",
+    "content": "Budget was cut for this quarter, revisit in Q3.",
+    "pinned": false,
+    "createdAt": "2026-06-11T08:45:00.000Z"
+  },
+  {
+    "id": "note-32",
+    "customerId": "customer-16",
+    "authorId": "user-2",
+    "content": "Positive feedback from the pilot team.",
+    "pinned": false,
+    "createdAt": "2026-05-04T16:15:00.000Z"
+  },
+  {
+    "id": "note-33",
+    "customerId": "customer-30",
+    "authorId": "user-2",
+    "content": "Escalated a support issue — engineering is investigating.",
+    "pinned": true,
+    "createdAt": "2026-05-01T15:30:00.000Z"
+  },
+  {
+    "id": "note-34",
+    "customerId": "customer-5",
+    "authorId": "user-1",
+    "content": "Had a great call — they are ready to move forward with procurement.",
+    "pinned": false,
+    "createdAt": "2026-06-29T12:30:00.000Z"
+  }
+]

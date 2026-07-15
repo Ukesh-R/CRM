@@ -1,0 +1,578 @@
+[
+  {
+    "id": "activity-11",
+    "type": "NOTE",
+    "customerId": "customer-39",
+    "customerName": "Charlotte Sullivan",
+    "userId": "user-2",
+    "description": "Added a note for Charlotte Sullivan",
+    "createdAt": "2026-07-15T16:45:00.000Z"
+  },
+  {
+    "id": "activity-64",
+    "type": "CALL",
+    "customerId": "customer-1",
+    "customerName": "Zoe Okafor",
+    "userId": "user-3",
+    "description": "Logged a call with Zoe Okafor",
+    "createdAt": "2026-07-15T16:15:00.000Z"
+  },
+  {
+    "id": "activity-19",
+    "type": "CUSTOMER_CREATED",
+    "customerId": "customer-35",
+    "customerName": "Zoe Hendricks",
+    "userId": "user-2",
+    "description": "Created customer record for Zoe Hendricks",
+    "createdAt": "2026-07-15T12:45:00.000Z"
+  },
+  {
+    "id": "activity-43",
+    "type": "CUSTOMER_CREATED",
+    "customerId": "customer-42",
+    "customerName": "Layla Sullivan",
+    "userId": "user-3",
+    "description": "Created customer record for Layla Sullivan",
+    "createdAt": "2026-07-06T15:45:00.000Z"
+  },
+  {
+    "id": "activity-30",
+    "type": "CUSTOMER_CREATED",
+    "customerId": "customer-2",
+    "customerName": "Emma Delgado",
+    "userId": "user-3",
+    "description": "Created customer record for Emma Delgado",
+    "createdAt": "2026-07-04T11:15:00.000Z"
+  },
+  {
+    "id": "activity-54",
+    "type": "EMAIL",
+    "customerId": "customer-32",
+    "customerName": "Noah Ferreira",
+    "userId": "user-2",
+    "description": "Sent an email to Noah Ferreira",
+    "createdAt": "2026-07-04T11:15:00.000Z"
+  },
+  {
+    "id": "activity-62",
+    "type": "MEETING",
+    "customerId": "customer-20",
+    "customerName": "Elijah Okafor",
+    "userId": "user-3",
+    "description": "Held a meeting with Elijah Okafor",
+    "createdAt": "2026-07-02T11:15:00.000Z"
+  },
+  {
+    "id": "activity-15",
+    "type": "STATUS_CHANGE",
+    "customerId": "customer-37",
+    "customerName": "Zoe Hayes",
+    "userId": "user-3",
+    "description": "Updated status for Zoe Hayes",
+    "createdAt": "2026-07-01T11:30:00.000Z"
+  },
+  {
+    "id": "activity-23",
+    "type": "NOTE",
+    "customerId": "customer-37",
+    "customerName": "Zoe Hayes",
+    "userId": "user-4",
+    "description": "Added a note for Zoe Hayes",
+    "createdAt": "2026-06-29T08:00:00.000Z"
+  },
+  {
+    "id": "activity-14",
+    "type": "CUSTOMER_CREATED",
+    "customerId": "customer-7",
+    "customerName": "Emma Bishop",
+    "userId": "user-5",
+    "description": "Created customer record for Emma Bishop",
+    "createdAt": "2026-06-28T17:45:00.000Z"
+  },
+  {
+    "id": "activity-47",
+    "type": "CALL",
+    "customerId": "customer-18",
+    "customerName": "Levi Bennett",
+    "userId": "user-5",
+    "description": "Logged a call with Levi Bennett",
+    "createdAt": "2026-06-28T16:30:00.000Z"
+  },
+  {
+    "id": "activity-10",
+    "type": "NOTE",
+    "customerId": "customer-18",
+    "customerName": "Levi Bennett",
+    "userId": "user-1",
+    "description": "Added a note for Levi Bennett",
+    "createdAt": "2026-06-27T11:15:00.000Z"
+  },
+  {
+    "id": "activity-53",
+    "type": "TASK",
+    "customerId": "customer-45",
+    "customerName": "Leo Delgado",
+    "userId": "user-5",
+    "description": "Completed a task for Leo Delgado",
+    "createdAt": "2026-06-22T12:00:00.000Z"
+  },
+  {
+    "id": "activity-56",
+    "type": "TASK",
+    "customerId": "customer-33",
+    "customerName": "Harper Larsen",
+    "userId": "user-1",
+    "description": "Completed a task for Harper Larsen",
+    "createdAt": "2026-06-21T11:15:00.000Z"
+  },
+  {
+    "id": "activity-57",
+    "type": "CALL",
+    "customerId": "customer-31",
+    "customerName": "Elijah Sinclair",
+    "userId": "user-4",
+    "description": "Logged a call with Elijah Sinclair",
+    "createdAt": "2026-06-20T16:30:00.000Z"
+  },
+  {
+    "id": "activity-26",
+    "type": "EMAIL",
+    "customerId": "customer-1",
+    "customerName": "Zoe Okafor",
+    "userId": "user-5",
+    "description": "Sent an email to Zoe Okafor",
+    "createdAt": "2026-06-18T14:30:00.000Z"
+  },
+  {
+    "id": "activity-50",
+    "type": "NOTE",
+    "customerId": "customer-19",
+    "customerName": "Mason Patel",
+    "userId": "user-3",
+    "description": "Added a note for Mason Patel",
+    "createdAt": "2026-06-16T12:15:00.000Z"
+  },
+  {
+    "id": "activity-4",
+    "type": "EMAIL",
+    "customerId": "customer-36",
+    "customerName": "Zoe Pierce",
+    "userId": "user-1",
+    "description": "Sent an email to Zoe Pierce",
+    "createdAt": "2026-06-16T11:45:00.000Z"
+  },
+  {
+    "id": "activity-31",
+    "type": "CUSTOMER_CREATED",
+    "customerId": "customer-32",
+    "customerName": "Noah Ferreira",
+    "userId": "user-2",
+    "description": "Created customer record for Noah Ferreira",
+    "createdAt": "2026-06-13T14:45:00.000Z"
+  },
+  {
+    "id": "activity-35",
+    "type": "CALL",
+    "customerId": "customer-8",
+    "customerName": "Hannah Ferreira",
+    "userId": "user-2",
+    "description": "Logged a call with Hannah Ferreira",
+    "createdAt": "2026-06-11T14:00:00.000Z"
+  },
+  {
+    "id": "activity-48",
+    "type": "TASK",
+    "customerId": "customer-40",
+    "customerName": "Grace Pierce",
+    "userId": "user-4",
+    "description": "Completed a task for Grace Pierce",
+    "createdAt": "2026-06-11T10:45:00.000Z"
+  },
+  {
+    "id": "activity-22",
+    "type": "CALL",
+    "customerId": "customer-8",
+    "customerName": "Hannah Ferreira",
+    "userId": "user-3",
+    "description": "Logged a call with Hannah Ferreira",
+    "createdAt": "2026-06-11T10:00:00.000Z"
+  },
+  {
+    "id": "activity-9",
+    "type": "NOTE",
+    "customerId": "customer-33",
+    "customerName": "Harper Larsen",
+    "userId": "user-2",
+    "description": "Added a note for Harper Larsen",
+    "createdAt": "2026-06-10T08:00:00.000Z"
+  },
+  {
+    "id": "activity-3",
+    "type": "CUSTOMER_CREATED",
+    "customerId": "customer-39",
+    "customerName": "Charlotte Sullivan",
+    "userId": "user-4",
+    "description": "Created customer record for Charlotte Sullivan",
+    "createdAt": "2026-06-06T10:00:00.000Z"
+  },
+  {
+    "id": "activity-55",
+    "type": "CALL",
+    "customerId": "customer-4",
+    "customerName": "Amelia Reyes",
+    "userId": "user-4",
+    "description": "Logged a call with Amelia Reyes",
+    "createdAt": "2026-06-05T08:30:00.000Z"
+  },
+  {
+    "id": "activity-42",
+    "type": "CALL",
+    "customerId": "customer-33",
+    "customerName": "Harper Larsen",
+    "userId": "user-1",
+    "description": "Logged a call with Harper Larsen",
+    "createdAt": "2026-06-04T14:30:00.000Z"
+  },
+  {
+    "id": "activity-59",
+    "type": "EMAIL",
+    "customerId": "customer-47",
+    "customerName": "Scarlett Novak",
+    "userId": "user-4",
+    "description": "Sent an email to Scarlett Novak",
+    "createdAt": "2026-06-01T14:45:00.000Z"
+  },
+  {
+    "id": "activity-20",
+    "type": "CUSTOMER_CREATED",
+    "customerId": "customer-42",
+    "customerName": "Layla Sullivan",
+    "userId": "user-1",
+    "description": "Created customer record for Layla Sullivan",
+    "createdAt": "2026-06-01T11:30:00.000Z"
+  },
+  {
+    "id": "activity-5",
+    "type": "CUSTOMER_CREATED",
+    "customerId": "customer-31",
+    "customerName": "Elijah Sinclair",
+    "userId": "user-2",
+    "description": "Created customer record for Elijah Sinclair",
+    "createdAt": "2026-05-31T12:00:00.000Z"
+  },
+  {
+    "id": "activity-60",
+    "type": "MEETING",
+    "customerId": "customer-30",
+    "customerName": "Zoe Ferreira",
+    "userId": "user-2",
+    "description": "Held a meeting with Zoe Ferreira",
+    "createdAt": "2026-05-25T13:45:00.000Z"
+  },
+  {
+    "id": "activity-34",
+    "type": "CUSTOMER_CREATED",
+    "customerId": "customer-18",
+    "customerName": "Levi Bennett",
+    "userId": "user-1",
+    "description": "Created customer record for Levi Bennett",
+    "createdAt": "2026-05-24T11:15:00.000Z"
+  },
+  {
+    "id": "activity-36",
+    "type": "CUSTOMER_CREATED",
+    "customerId": "customer-7",
+    "customerName": "Emma Bishop",
+    "userId": "user-3",
+    "description": "Created customer record for Emma Bishop",
+    "createdAt": "2026-05-22T13:30:00.000Z"
+  },
+  {
+    "id": "activity-8",
+    "type": "NOTE",
+    "customerId": "customer-2",
+    "customerName": "Emma Delgado",
+    "userId": "user-4",
+    "description": "Added a note for Emma Delgado",
+    "createdAt": "2026-05-21T13:15:00.000Z"
+  },
+  {
+    "id": "activity-21",
+    "type": "TASK",
+    "customerId": "customer-37",
+    "customerName": "Zoe Hayes",
+    "userId": "user-5",
+    "description": "Completed a task for Zoe Hayes",
+    "createdAt": "2026-05-19T12:15:00.000Z"
+  },
+  {
+    "id": "activity-25",
+    "type": "CALL",
+    "customerId": "customer-10",
+    "customerName": "Mason Larsen",
+    "userId": "user-4",
+    "description": "Logged a call with Mason Larsen",
+    "createdAt": "2026-05-18T13:00:00.000Z"
+  },
+  {
+    "id": "activity-41",
+    "type": "EMAIL",
+    "customerId": "customer-21",
+    "customerName": "Mason Pierce",
+    "userId": "user-3",
+    "description": "Sent an email to Mason Pierce",
+    "createdAt": "2026-05-18T12:30:00.000Z"
+  },
+  {
+    "id": "activity-46",
+    "type": "CUSTOMER_CREATED",
+    "customerId": "customer-46",
+    "customerName": "Owen Morgan",
+    "userId": "user-2",
+    "description": "Created customer record for Owen Morgan",
+    "createdAt": "2026-05-16T09:30:00.000Z"
+  },
+  {
+    "id": "activity-37",
+    "type": "CALL",
+    "customerId": "customer-16",
+    "customerName": "Anthony Foster",
+    "userId": "user-5",
+    "description": "Logged a call with Anthony Foster",
+    "createdAt": "2026-05-14T10:45:00.000Z"
+  },
+  {
+    "id": "activity-28",
+    "type": "TASK",
+    "customerId": "customer-1",
+    "customerName": "Zoe Okafor",
+    "userId": "user-2",
+    "description": "Completed a task for Zoe Okafor",
+    "createdAt": "2026-05-08T08:45:00.000Z"
+  },
+  {
+    "id": "activity-61",
+    "type": "MEETING",
+    "customerId": "customer-37",
+    "customerName": "Zoe Hayes",
+    "userId": "user-1",
+    "description": "Held a meeting with Zoe Hayes",
+    "createdAt": "2026-05-07T17:45:00.000Z"
+  },
+  {
+    "id": "activity-38",
+    "type": "NOTE",
+    "customerId": "customer-25",
+    "customerName": "Jack Delgado",
+    "userId": "user-2",
+    "description": "Added a note for Jack Delgado",
+    "createdAt": "2026-05-06T17:00:00.000Z"
+  },
+  {
+    "id": "activity-27",
+    "type": "CALL",
+    "customerId": "customer-41",
+    "customerName": "Sebastian Hayes",
+    "userId": "user-2",
+    "description": "Logged a call with Sebastian Hayes",
+    "createdAt": "2026-04-29T12:15:00.000Z"
+  },
+  {
+    "id": "activity-33",
+    "type": "NOTE",
+    "customerId": "customer-26",
+    "customerName": "Owen Sinclair",
+    "userId": "user-3",
+    "description": "Added a note for Owen Sinclair",
+    "createdAt": "2026-04-28T09:15:00.000Z"
+  },
+  {
+    "id": "activity-2",
+    "type": "STATUS_CHANGE",
+    "customerId": "customer-16",
+    "customerName": "Anthony Foster",
+    "userId": "user-4",
+    "description": "Updated status for Anthony Foster",
+    "createdAt": "2026-04-24T12:45:00.000Z"
+  },
+  {
+    "id": "activity-44",
+    "type": "CALL",
+    "customerId": "customer-15",
+    "customerName": "Harper Hendricks",
+    "userId": "user-5",
+    "description": "Logged a call with Harper Hendricks",
+    "createdAt": "2026-04-22T12:00:00.000Z"
+  },
+  {
+    "id": "activity-12",
+    "type": "EMAIL",
+    "customerId": "customer-45",
+    "customerName": "Leo Delgado",
+    "userId": "user-3",
+    "description": "Sent an email to Leo Delgado",
+    "createdAt": "2026-04-20T15:00:00.000Z"
+  },
+  {
+    "id": "activity-51",
+    "type": "NOTE",
+    "customerId": "customer-48",
+    "customerName": "Harper Sinclair",
+    "userId": "user-4",
+    "description": "Added a note for Harper Sinclair",
+    "createdAt": "2026-04-20T11:30:00.000Z"
+  },
+  {
+    "id": "activity-16",
+    "type": "NOTE",
+    "customerId": "customer-6",
+    "customerName": "Harper Delgado",
+    "userId": "user-1",
+    "description": "Added a note for Harper Delgado",
+    "createdAt": "2026-04-19T16:30:00.000Z"
+  },
+  {
+    "id": "activity-52",
+    "type": "MEETING",
+    "customerId": "customer-48",
+    "customerName": "Harper Sinclair",
+    "userId": "user-1",
+    "description": "Held a meeting with Harper Sinclair",
+    "createdAt": "2026-04-19T12:00:00.000Z"
+  },
+  {
+    "id": "activity-7",
+    "type": "TASK",
+    "customerId": "customer-47",
+    "customerName": "Scarlett Novak",
+    "userId": "user-2",
+    "description": "Completed a task for Scarlett Novak",
+    "createdAt": "2026-04-09T17:15:00.000Z"
+  },
+  {
+    "id": "activity-1",
+    "type": "EMAIL",
+    "customerId": "customer-42",
+    "customerName": "Layla Sullivan",
+    "userId": "user-5",
+    "description": "Sent an email to Layla Sullivan",
+    "createdAt": "2026-04-09T15:45:00.000Z"
+  },
+  {
+    "id": "activity-45",
+    "type": "EMAIL",
+    "customerId": "customer-12",
+    "customerName": "Zoe Hendricks",
+    "userId": "user-3",
+    "description": "Sent an email to Zoe Hendricks",
+    "createdAt": "2026-04-08T11:00:00.000Z"
+  },
+  {
+    "id": "activity-18",
+    "type": "STATUS_CHANGE",
+    "customerId": "customer-37",
+    "customerName": "Zoe Hayes",
+    "userId": "user-3",
+    "description": "Updated status for Zoe Hayes",
+    "createdAt": "2026-04-07T09:15:00.000Z"
+  },
+  {
+    "id": "activity-6",
+    "type": "EMAIL",
+    "customerId": "customer-14",
+    "customerName": "Hannah Ferreira",
+    "userId": "user-5",
+    "description": "Sent an email to Hannah Ferreira",
+    "createdAt": "2026-04-05T10:30:00.000Z"
+  },
+  {
+    "id": "activity-29",
+    "type": "TASK",
+    "customerId": "customer-25",
+    "customerName": "Jack Delgado",
+    "userId": "user-4",
+    "description": "Completed a task for Jack Delgado",
+    "createdAt": "2026-04-01T10:45:00.000Z"
+  },
+  {
+    "id": "activity-13",
+    "type": "NOTE",
+    "customerId": "customer-31",
+    "customerName": "Elijah Sinclair",
+    "userId": "user-5",
+    "description": "Added a note for Elijah Sinclair",
+    "createdAt": "2026-03-29T17:30:00.000Z"
+  },
+  {
+    "id": "activity-24",
+    "type": "NOTE",
+    "customerId": "customer-44",
+    "customerName": "Abigail Larsen",
+    "userId": "user-4",
+    "description": "Added a note for Abigail Larsen",
+    "createdAt": "2026-03-27T12:15:00.000Z"
+  },
+  {
+    "id": "activity-39",
+    "type": "TASK",
+    "customerId": "customer-33",
+    "customerName": "Harper Larsen",
+    "userId": "user-5",
+    "description": "Completed a task for Harper Larsen",
+    "createdAt": "2026-03-27T09:15:00.000Z"
+  },
+  {
+    "id": "activity-17",
+    "type": "STATUS_CHANGE",
+    "customerId": "customer-30",
+    "customerName": "Zoe Ferreira",
+    "userId": "user-5",
+    "description": "Updated status for Zoe Ferreira",
+    "createdAt": "2026-03-27T08:00:00.000Z"
+  },
+  {
+    "id": "activity-49",
+    "type": "CUSTOMER_CREATED",
+    "customerId": "customer-8",
+    "customerName": "Hannah Ferreira",
+    "userId": "user-4",
+    "description": "Created customer record for Hannah Ferreira",
+    "createdAt": "2026-03-26T13:00:00.000Z"
+  },
+  {
+    "id": "activity-40",
+    "type": "CUSTOMER_CREATED",
+    "customerId": "customer-24",
+    "customerName": "Noah Coleman",
+    "userId": "user-1",
+    "description": "Created customer record for Noah Coleman",
+    "createdAt": "2026-03-23T16:15:00.000Z"
+  },
+  {
+    "id": "activity-32",
+    "type": "TASK",
+    "customerId": "customer-10",
+    "customerName": "Mason Larsen",
+    "userId": "user-4",
+    "description": "Completed a task for Mason Larsen",
+    "createdAt": "2026-03-22T10:30:00.000Z"
+  },
+  {
+    "id": "activity-63",
+    "type": "EMAIL",
+    "customerId": "customer-11",
+    "customerName": "Leo Sinclair",
+    "userId": "user-4",
+    "description": "Sent an email to Leo Sinclair",
+    "createdAt": "2026-03-18T13:30:00.000Z"
+  },
+  {
+    "id": "activity-58",
+    "type": "STATUS_CHANGE",
+    "customerId": "customer-38",
+    "customerName": "Mia Foster",
+    "userId": "user-1",
+    "description": "Updated status for Mia Foster",
+    "createdAt": "2026-03-17T15:45:00.000Z"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "notification-2",
+    "userId": "user-2",
+    "type": "CUSTOMER_ASSIGNED",
+    "title": "New customer assigned",
+    "message": "A new customer has been assigned to you. (Evelyn Sullivan)",
+    "link": "/customers/customer-29",
+    "read": true,
+    "createdAt": "2026-07-14T17:30:00.000Z"
+  },
+  {
+    "id": "notification-8",
+    "userId": "user-1",
+    "type": "CUSTOMER_ASSIGNED",
+    "title": "New customer assigned",
+    "message": "A new customer has been assigned to you. (Mason Pierce)",
+    "link": "/customers/customer-21",
+    "read": false,
+    "createdAt": "2026-07-13T16:15:00.000Z"
+  },
+  {
+    "id": "notification-5",
+    "userId": "user-1",
+    "type": "TASK_DUE",
+    "title": "Task due soon",
+    "message": "You have a task due within 24 hours. (Zoe Hendricks)",
+    "link": "/customers/customer-12",
+    "read": false,
+    "createdAt": "2026-07-13T13:00:00.000Z"
+  },
+  {
+    "id": "notification-14",
+    "userId": "user-4",
+    "type": "MEETING_REMINDER",
+    "title": "Upcoming meeting",
+    "message": "You have a meeting scheduled soon. (Wyatt Foster)",
+    "link": "/customers/customer-5",
+    "read": false,
+    "createdAt": "2026-07-12T16:15:00.000Z"
+  },
+  {
+    "id": "notification-6",
+    "userId": "user-2",
+    "type": "TASK_DUE",
+    "title": "Task due soon",
+    "message": "You have a task due within 24 hours. (Amelia Reyes)",
+    "link": "/customers/customer-13",
+    "read": true,
+    "createdAt": "2026-07-12T08:15:00.000Z"
+  },
+  {
+    "id": "notification-15",
+    "userId": "user-3",
+    "type": "TASK_DUE",
+    "title": "Task due soon",
+    "message": "You have a task due within 24 hours. (Emma Delgado)",
+    "link": "/customers/customer-2",
+    "read": false,
+    "createdAt": "2026-07-10T12:30:00.000Z"
+  },
+  {
+    "id": "notification-13",
+    "userId": "user-4",
+    "type": "MENTION",
+    "title": "You were mentioned",
+    "message": "Someone mentioned you in a note. (Mason Pierce)",
+    "link": "/customers/customer-21",
+    "read": false,
+    "createdAt": "2026-07-08T14:00:00.000Z"
+  },
+  {
+    "id": "notification-1",
+    "userId": "user-5",
+    "type": "CUSTOMER_ASSIGNED",
+    "title": "New customer assigned",
+    "message": "A new customer has been assigned to you. (Mason Larsen)",
+    "link": "/customers/customer-10",
+    "read": true,
+    "createdAt": "2026-07-07T12:45:00.000Z"
+  },
+  {
+    "id": "notification-7",
+    "userId": "user-1",
+    "type": "MEETING_REMINDER",
+    "title": "Upcoming meeting",
+    "message": "You have a meeting scheduled soon. (Emma Bishop)",
+    "link": "/customers/customer-7",
+    "read": false,
+    "createdAt": "2026-07-04T11:45:00.000Z"
+  },
+  {
+    "id": "notification-9",
+    "userId": "user-3",
+    "type": "MENTION",
+    "title": "You were mentioned",
+    "message": "Someone mentioned you in a note. (Evelyn Sullivan)",
+    "link": "/customers/customer-29",
+    "read": true,
+    "createdAt": "2026-07-03T14:00:00.000Z"
+  },
+  {
+    "id": "notification-16",
+    "userId": "user-2",
+    "type": "MEETING_REMINDER",
+    "title": "Upcoming meeting",
+    "message": "You have a meeting scheduled soon. (Amelia Reyes)",
+    "link": "/customers/customer-4",
+    "read": true,
+    "createdAt": "2026-07-02T09:15:00.000Z"
+  },
+  {
+    "id": "notification-12",
+    "userId": "user-3",
+    "type": "STATUS_CHANGE",
+    "title": "Customer status changed",
+    "message": "A customer status was updated. (Scarlett Rivera)",
+    "link": "/customers/customer-17",
+    "read": false,
+    "createdAt": "2026-07-02T08:15:00.000Z"
+  },
+  {
+    "id": "notification-4",
+    "userId": "user-1",
+    "type": "MEETING_REMINDER",
+    "title": "Upcoming meeting",
+    "message": "You have a meeting scheduled soon. (Zoe Hendricks)",
+    "link": "/customers/customer-35",
+    "read": false,
+    "createdAt": "2026-06-30T14:15:00.000Z"
+  },
+  {
+    "id": "notification-11",
+    "userId": "user-4",
+    "type": "MEETING_REMINDER",
+    "title": "Upcoming meeting",
+    "message": "You have a meeting scheduled soon. (Mason Bennett)",
+    "link": "/customers/customer-34",
+    "read": true,
+    "createdAt": "2026-06-29T14:15:00.000Z"
+  },
+  {
+    "id": "notification-17",
+    "userId": "user-5",
+    "type": "MEETING_REMINDER",
+    "title": "Upcoming meeting",
+    "message": "You have a meeting scheduled soon. (Zoe Ferreira)",
+    "link": "/customers/customer-30",
+    "read": false,
+    "createdAt": "2026-06-26T10:00:00.000Z"
+  },
+  {
+    "id": "notification-10",
+    "userId": "user-2",
+    "type": "STATUS_CHANGE",
+    "title": "Customer status changed",
+    "message": "A customer status was updated. (Scarlett Rivera)",
+    "link": "/customers/customer-17",
+    "read": true,
+    "createdAt": "2026-06-26T09:30:00.000Z"
+  },
+  {
+    "id": "notification-18",
+    "userId": "user-2",
+    "type": "TASK_DUE",
+    "title": "Task due soon",
+    "message": "You have a task due within 24 hours. (Hannah Ferreira)",
+    "link": "/customers/customer-14",
+    "read": true,
+    "createdAt": "2026-06-25T12:00:00.000Z"
+  },
+  {
+    "id": "notification-3",
+    "userId": "user-2",
+    "type": "MENTION",
+    "title": "You were mentioned",
+    "message": "Someone mentioned you in a note. (Charlotte Sullivan)",
+    "link": "/customers/customer-39",
+    "read": false,
+    "createdAt": "2026-06-25T11:15:00.000Z"
+  }
+]
